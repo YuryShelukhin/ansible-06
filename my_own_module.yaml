@@ -1,0 +1,9 @@
+---
+- name: Single task playbook for my_own_module
+  hosts: localhost
+  gather_facts: true
+  tasks:
+    - name: Create a text file with specified content
+      my_own_module:
+        path: "/tmp/playbook_test.txt"
+        content: "Hello from single task playbook!"

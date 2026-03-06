@@ -1,0 +1,4 @@
+# Default path for the file
+my_own_path: "/tmp/default_role_test.txt"
+# Default content
+my_own_content: "Hello from role default!"
