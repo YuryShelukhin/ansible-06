@@ -1,0 +1,8 @@
+---
+- hosts: localhost
+  gather_facts: true
+  roles:
+    - role: my_own_namespace.yandex_cloud_elk.my_own_role
+      vars:
+        my_own_path: "/tmp/custom_path.txt"
+        my_own_content: "Custom content from playbook"
